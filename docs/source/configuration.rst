@@ -528,6 +528,16 @@ The background and text color of selected UI elements.
 
 If enabled we use numeric (instead of alphabetical) tags when executing :code:`keyboard_*` commands.
 
+:code:`keyboard_select_font_size`
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Font size (in pixels) of the tags shown when executing :code:`keyboard_*` commands (such as :code:`keyboard_select`, :code:`keyboard_smart_jump`, and :code:`keyboard_overview`) and :code:`open_link`.
+Default value is 20. Acceptable values are integers between 1 and 100.
+
+.. code-block:: console
+
+   keyboard_select_font_size	20
+
 :code:`source`
 ^^^^^^^^^^^^^^
 
