@@ -19,7 +19,7 @@ Third-party packages for Linux
 ------------------------------
 If you prefer to install sioyek with a package manager, you can look at this list.
 Please note that they are provided by third party packagers.
-USE AT YOUR OWN RISK! If you're reporting a bug for a thrid-party package, please mention which package you're using.
+USE AT YOUR OWN RISK! If you're reporting a bug for a third-party package, please mention which package you're using.
 
 +----------------------+--------------------------------------------------------------------------------------------------------------------------+
 | Distro               | Link                                                                                                                     |

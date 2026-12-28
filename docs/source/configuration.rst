@@ -144,7 +144,7 @@ Example:
 
    middle_click_search_engine 		g
 
-This causes the search engine configures using :code:`search_url_g` to be used when middle clicking on text.
+This causes the search engine configured using :code:`search_url_g` to be used when middle clicking on text.
 
 :code:`zoom_inc_factor`
 ^^^^^^^^^^^^^^^^^^^^^^^
@@ -273,7 +273,7 @@ A prefix character to use before list of items (for example can be used to displ
 :code:`check_for_updates_on_startup`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If set, sioyek checks for new versions on startup and notifies the user if a new version if available.
+If set, sioyek checks for new versions on startup and notifies the user if a new version is available.
 
 .. code-block:: console
 
@@ -315,7 +315,7 @@ Allow you to customize the appearance of status bar.
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Predefined shell commands to be executed using :code:`execute_predefined_command`. :code:`%1` expands to the path of the current file, :code:`%2` expands to name of the current file and :code:`%3` expands to current selected text.
-For example, suppose you have a command named :code:`ocr` which takes a file path and produces an OCR'd version of the document. You can add the following to you :code:`prefs_user.config`:
+For example, suppose you have a command named :code:`ocr` which takes a file path and produces an OCR'd version of the document. You can add the following to your :code:`prefs_user.config`:
 
 .. code-block:: console
 
@@ -324,7 +324,7 @@ For example, suppose you have a command named :code:`ocr` which takes a file pat
 You can later quickly invoke this command by executing :code:`execute_predefined_command` and then pressing :code:`o`.
 
 .. warning::
-   The command parsing code in sioyek is not very good. For example it can not handle multiple commands like :code:`command1 args;command2` or commands that include spaces. If you want to run a complex command, first put all commands in a script file and then run the script file using using sioyek like this: :code:`/path/to/script.sh %1 %2 %3`.
+   The command parsing code in sioyek is not very good. For example it can not handle multiple commands like :code:`command1 args;command2` or commands that include spaces. If you want to run a complex command, first put all commands in a script file and then run the script file using sioyek like this: :code:`/path/to/script.sh %1 %2 %3`.
 
 :code:`papers_folder_path`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -345,7 +345,7 @@ If set, we use linear texture filtering instead of the normal nearest neighbour 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Configures the size and position of the main window and the helper window. :code:`single_main_window_*` is used when helper window is closed and the other configs are used when both windows are opened. 
-These values are automatically written to :code:`auto.cong` file when sioyek exits but you can manually override them by setting them in your :code:`prefs_user.config`.
+These values are automatically written to :code:`auto.config` file when sioyek exits but you can manually override them by setting them in your :code:`prefs_user.config`.
 
 .. code-block:: console
 
@@ -378,7 +378,7 @@ Used to adjust the appearance of page separator.
 :code:`fit_to_page_width_ratio`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Ratio of screen width to use when using :code:`fit_to_screen_width_ratio` command. Can be useful for very wide screens.
+Ratio of screen width to use when using :code:`fit_to_page_width_ratio` command. Can be useful for very wide screens.
 
 .. code-block:: console
 
@@ -433,9 +433,6 @@ Custom commands to run when mouse click is pressed while modifier keys are held 
 
    control_click_command overview_under_cursor
 
-
-If set, single clicking and dragging mouse selects entire words rather than characters.
-
 :code:`use_legacy_keybinds`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -476,7 +473,7 @@ If enabled, highlights the selected text by middle clicking on it.
 :code:`smooth_scroll_speed` and :code:`smooth_scroll_drag`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-When smooth scrolling is enabled (using :code:`toggle_smooth_scroll` command), these control the speed and slowdown of movement.
+When smooth scrolling is enabled (using :code:`toggle_smooth_scroll_mode` command), these control the speed and slowdown of movement.
 
 .. code-block:: console
 
@@ -486,7 +483,7 @@ When smooth scrolling is enabled (using :code:`toggle_smooth_scroll` command), t
 :code:`super_fast_search`
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If enabled, indexes the document text and considerably speeds of searching. It also enables :code:`regex_search` command which uses the index to search for regular expressions.
+If enabled, indexes the document text and considerably speeds up searching. It also enables :code:`regex_search` command which uses the index to search for regular expressions.
 
 :code:`show_closest_bookmark_in_statusbar`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
