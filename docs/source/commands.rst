@@ -5,8 +5,8 @@ All sioyek keybindings execute some command. You can open a searchable list of a
 Below is a list of all available sioyek commands.
 
 
-:code:`goto_beginnig`
-^^^^^^^^^^^^^^^^^^^^^
+:code:`goto_beginning`
+^^^^^^^^^^^^^^^^^^^^^^
 Go to the beginning of the document. If prefixed with a number, it will go to that page number.
 
 :code:`goto_end`
@@ -141,7 +141,7 @@ when you go back by executing :code:`prev_state`.
 
 :code:`open_prev_doc`
 ^^^^^^^^^^^^^^^^^^^^^
-Open a list of all opened document using sioyek.
+Open a list of all opened documents using sioyek.
 
 :code:`open_document_embedded`
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -178,7 +178,7 @@ Open a list of all sioyek commands.
 
 :code:`external_search`
 ^^^^^^^^^^^^^^^^^^^^^^^
-Search the selected text in the extenal search engine corresponding to the following symbol.
+Search the selected text in the external search engine corresponding to the following symbol.
 
 :code:`open_selected_url`
 ^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -205,12 +205,12 @@ fills the entire window.
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Toggle mouse drag mode. In mouse drag mode, clicking and dragging using mouse moves the document (instead of selecting text).
 
-:code:`close_window`
-^^^^^^^^^^^^^^^^^^^^
+:code:`close_window` and :code:`q`
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Close the current window.
 
-:code:`quit` and :code:`q`
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+:code:`quit`
+^^^^^^^^^^^^
 Quit sioyek (closes all windows).
 
 :code:`open_link`
@@ -416,7 +416,7 @@ Open the overview window to the closest portal to current document location.
 :code:`select_rect`
 ^^^^^^^^^^^^^^^^^^^
 
-Select a rectangle (can be used in extensions using :code:`%{selected_rectangle}` variable).
+Select a rectangle (can be used in extensions using :code:`%{selected_rect}` variable).
 
 :code:`donate`
 ^^^^^^^^^^^^^^
