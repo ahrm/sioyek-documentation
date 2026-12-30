@@ -33,7 +33,7 @@ Basic Movement
 ^^^^^^^^^^^^^^
 - You can move the screen using the arrow keys. (corresponding to the following commands: :code:`move_down`, :code:`move_up`, :code:`move_left` and :code:`move_right`)
 - You can also use the mouse wheel to scroll the screen.
-- Press :code:`gg` to go to the first page and :code:`G` to go to the last page. (:code:`goto_begining` and :code:`goto_end` commands)
+- Press :code:`gg` to go to the first page and :code:`G` to go to the last page. (:code:`goto_beginning` and :code:`goto_end` commands)
 - In order to go to a specific page you can enter the page number and then press :code:`gg`. For example in order to go to page 42, you should enter :code:`42gg`.
 - To go to a specific page, you can also press the :code:`HOME` button which opens a menu where you can enter the page number. (:code:`goto_page_with_page_number` command)
 - Press :code:`space` to move the screen down and :code:`<Shift space>` to move the screen up. (:code:`screen_down` and :code:`screen_up` commands)
@@ -155,7 +155,7 @@ Sometimes, a paragraph is entirely about a previous part of the document. For ex
 
 - In order to create a portal, press :code:`p` (:code:`portal` command, note that portals are called "links" in the sioyek source code, however, in the documentation we refer to them as portal so as not to confuse them with PDF links). This creates an incomplete portal with the current location as the source. Now, navigate to the location of the referenced material and press :code:`p` again. This completes the portal with the second location as the destination.
 - Alternatively, you can create portals by pressing :code:`p` and then clicking on a PDF link. This automatically creates a portal from the location of the link to the link destination. Also you can middle click after pressing :code:`p` which uses `SmartJump`_ to determine the destination.
-- To view portal destinations, you need to open the helper window. You can open/close the helper widow by pressing :code:`f12` (:code:`toggle_window_configuration` command). This window automatically shows the destination of the portal with the closest source to the current location. This window is more useful for users with multiple monitors.
+- To view portal destinations, you need to open the helper window. You can open/close the helper window by pressing :code:`f12` (:code:`toggle_window_configuration` command). This window automatically shows the destination of the portal with the closest source to the current location. This window is more useful for users with multiple monitors.
 - You can delete the closest portal by entering :code:`dp` (:code:`delete_portal` command)
 - You can go to the destination of the closest link by executing :code:`goto_portal` command.
 - In order to edit the destination of the current link, press :code:`Shift p` (:code:`edit_portal` command). This automatically jumps you to the destination of the link. Now you can adjust the screen or zoom level. When you are done, return to the source location by going back in history (:code:`backspace` by default).
@@ -223,8 +223,8 @@ You can also export/import your data into/from a :code:`json` file by executing 
 
 Window Configuration
 ^^^^^^^^^^^^^^^^^^^^
-- Toggle fullscreen mode using :code:`f11` (:code:`toggle_window_configuration` command)
-- You can save your current window configuration `copy_window_size_config` command.
+- Toggle fullscreen mode using :code:`f11` (:code:`toggle_fullscreen` command)
+- You can save your current window configuration using the :code:`copy_window_size_config` command.
 
 Miscellaneous
 ^^^^^^^^^^^^^

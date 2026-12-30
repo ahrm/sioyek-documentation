@@ -52,12 +52,11 @@ Sioyek provides the following possible inputs to custom commands:
 * :code:`%{local_database}`: expands to the path of sioyek's local database file
 * :code:`%{shared_database}`: expands to the path of sioyek's shared database file
 * :code:`%{zoom_level}`: expands to the current document's zoom level
-* :code:`%{selection_begin_document}` and :code:`%{selection_end_document}`: expands to the current text selection in document space
 * :code:`%{selected_rect}`: expands to the current selected rectangle using :code:`select_rect` command
 
 
 .. warning::
-   In some builds of sioyek (for example AppImages), :code:`sioyek_path` does not expands to the correct path of the AppImage. In such cases you would have to just manually replace :code:`%{sioyek_path}` with the absolute path of sioyek's executable.
+   In some builds of sioyek (for example AppImages), :code:`sioyek_path` does not expand to the correct path of the AppImage. In such cases you would have to just manually replace :code:`%{sioyek_path}` with the absolute path of sioyek's executable.
 
 
 Controlling sioyek
@@ -189,7 +188,7 @@ Shared database files stores all your bookmarks, highlights, etc. The tables in 
 * :code:`opened_books`: stores a list of all opened books along with the current position and zoom level. Fields:
    * :code:`path`: :code:`md5`-hash of the document
    * :code:`offset_x`: current x-offset in the document (in absolute document space)
-   * :code:`offset_y`: current x-offset in the document (in absolute document space)
+   * :code:`offset_y`: current y-offset in the document (in absolute document space)
    * :code:`last_access_time`: last time we accessed this document
 
 For an example of how to use database files in extensions, see `this script <https://github.com/ahrm/sioyek-python-extensions/blob/main/src/sioyek/extract_highlights.py>`_ which extracts the highlights of the current document into a new document and creates portals from this new document to the corresponding locations in the original document.
